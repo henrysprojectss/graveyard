@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graveyard | Solana pool gallery</title>
+  <style>
+    html.loading {background:#071e13;overflow:hidden}
+    .loading body {visibility:hidden}
+    .loading body::before,.loading body::after {display:none}
+    .loading * {animation-play-state:paused!important}
+    .loading #loader {visibility:visible;position:fixed;inset:0;display:grid;place-content:center;gap:14px;background:#071e13;color:#b6fb60;font:bold 1rem system-ui;text-align:center;z-index:9999}
+    #loader progress {accent-color:#b6fb60;width:12rem}
+  </style>
+  <script>document.documentElement.classList.add('loading')</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" role="status">Loading GRAVEYARD…<progress aria-label="Loading assets"></progress></div>
+  <main>
+    <header>
+      <h1>GRAVEYARD</h1>
+      <p><span>Not all heroes are in Hollywood...<br>these are in the TRENCHES</span></p>
+    </header>
+    <div class="controls">
+      <label>Sort by <select id="sort">
+        <option value="score">Trending again</option>
+        <option value="crossing">Recently buried</option>
+        <option value="fdv">Highest peak FDV (est.)</option>
+        <option value="ath">Highest peak price</option>
+        <option value="holders">Most holders</option>
+        <option value="drop">Biggest volume drop</option>
+        <option value="peak">Most traded at peak</option>
+      </select></label>
+
+      <div class="credit">Powered by <a target="_blank" rel="noopener noreferrer" href="https://www.coingecko.com/en/api">CoinGecko API</a></div><details><summary>How it works</summary>
+        <p id="coverage"></p>
+        <p>We screen CoinGecko’s Solana Meme category for estimated peak FDV above $35 million. Each tracked pool qualifies at 10% or less of its best 30-day USD volume. Recently buried uses the day it last crossed into that range. Volume drop is measured as a percentage.</p>
+        <p>Last active day is the latest complete UTC day when the pool traded at least $10,000 and at least 5% of its average daily volume during its strongest 30 days.</p>
+        <p>Trending again looks for renewed trading, regardless of price direction. It requires $1,000 or more on the last complete UTC day, at least twice the preceding 30-day daily average and 10 unique traders when reported. Only qualifying scores rank, followed by the other pools.</p>
+        <p id="fresh"></p>
+      </details>
+    </div>
+    <p id="notice" role="status" hidden></p>
+    <section aria-label="Pool case studies"></section>
+    <template id="hero">
+      <button class="card" aria-haspopup="dialog">
+        <img alt="Portrait unavailable" width="446" height="425">
+        <h2></h2>
+        <p></p>
+
+        <strong>View story <svg aria-hidden="true" viewBox="0 0 24 20"><path d="M2 10h20m-8-8 8 8-8 8"/></svg></strong>
+      </button>
+    </template>
+    <nav class="pages" aria-label="Gallery pages">
+      <label>Heroes per page <select id="size">
+        <option selected>9</option><option>12</option><option>15</option><option>18</option><option>21</option>
+      </select></label>
+      <div id="numbers"></div>
+      <output aria-live="polite"></output>
+    </nav>
+    <details id="history">
+      <summary>Peak records for tracked heroes</summary><div class="credit">Powered by <a target="_blank" rel="noopener noreferrer" href="https://www.coingecko.com/en/api">CoinGecko API</a></div>
+      <p>USD · UTC dates · Estimated FDV uses reported supply at the all-time high price.</p>
+      <div tabindex="0" role="region" aria-label="Pool history">
+        <table><thead><tr><th>Hero</th><th>First observed</th><th>Peak day</th><th>Peak 30d · ending</th><th>Latest 30d · % of peak</th><th>Token high · date</th><th>Est. FDV at high</th></tr></thead><tbody></tbody></table>
+      </div>
+    </details>
+    <footer>Market data from CoinGecko and GeckoTerminal. Pool activity varies.</footer>
+  </main>
+  <dialog aria-labelledby="title">
+    <article>
+      <button class="close" aria-label="Close story" autofocus>×</button>
+      <div class="intro">
+        <img alt="Portrait unavailable">
+        <div><h2 id="title"></h2><p id="venue"></p>Solana pool<div class="star">✦</div></div>
+      </div>
+      <div class="ledger">
+        <dl></dl>
+        <div id="tribute"></div>
+      </div>
+      <div class="star">✦</div>
+      <h3>What happened</h3>
+      <p id="story"></p>
+      <details id="stats"><summary>Pool activity</summary><div class="volume"></div></details>
+      <button id="copy" type="button" aria-live="polite">Copy story link</button>
+      <input id="link" readonly hidden aria-label="Story link to copy">
+      <div class="credit">Powered by <a target="_blank" rel="noopener noreferrer" href="https://www.coingecko.com/en/api">CoinGecko API</a></div><p id="basis"></p><nav aria-label="Sources"><a target="_blank" rel="noopener noreferrer">Pool</a><a target="_blank" rel="noopener noreferrer" title="Select Holders beside Transactions on GeckoTerminal">Holders</a><a target="_blank" rel="noopener noreferrer">CoinGecko</a></nav>
+    </article>
+  </dialog>
+
+  <script src="activity.js"></script>
+  <script src="story.js"></script>
+  <script src="haunts.js"></script>
+</body>
+</html>

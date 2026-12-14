@@ -1,0 +1,17 @@
+.env*
+!.env.example
+.local-env-path
+.cache/
+.hosting/
+*.tmp
+*.zip
+.DS_Store
+history.json
+registry.json
+screen.json
+details.json
+heroes.js
+gallery-concept.png
+art/bome.png
+art/libra.png
+art/slerf.png

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 340" fill="#03150c">
+<g id="stones">
+<path d="M0 96q78-14 109 81l115 150H0Z"/>
+<g transform="rotate(-11 46 139)">
+<path fill="#214c39" stroke="#020f08" stroke-width="8" d="M10 180V75a37 37 0 0 1 74 0v105Z"/>
+<path d="M40 140V96H20V84h20V64h13v20h19v12H53v44Z"/>
+</g>
+<path fill="#38644f" d="M12 289V189a25 25 0 0 1 50 0v110z"/>
+<path d="M18 276v-87q8-39 37 1-19-15-30 0zm16-76 12 14-8 7 7 30-14-34 10-4zM0 264l18 13-7-23 32 23 33-50-8 49 61-23v87H0z"/>
+</g>
+<use href="#stones" transform="translate(1440 27) scale(-1 1)"/>
+<path d="M0 299q190-70 483 5t957-21v57H0z"/>
+</svg>

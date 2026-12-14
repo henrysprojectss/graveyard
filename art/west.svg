@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 920" fill="#051d15">
+<defs>
+ <g id="stone" stroke="#051d15" stroke-width="7" fill="#204837">
+  <path d="M0 90V32a32 32 0 0 1 64 0v58Z"/><path d="M32 15v44M16 31h32"/>
+  <path d="m46 89-6-19 7 3-5-12" stroke-width="3" fill="none"/>
+ </g>
+ <path id="bat" d="M0 0Q22-4 31 12L32 4 38 10 45 4 44 13Q57-4 77 0 59 5 62 19 46 14 38 29 30 15 16 19 17 6 0 0"/>
+ <path id="grass" d="M0 0l-10-22 16 13 4-22 5 21 19-11L21 0"/>
+</defs>
+<g fill="#39634e" opacity=".6"><path d="M-5 177q69-30 110-13 43-49 84-6 44-10 82 10Z"/><path d="M23 566q17-16 42-13 24-36 60-3 43-2 57 14Z"/></g>
+<use href="#bat" transform="translate(137 83) rotate(-14) scale(.8)"/><use href="#bat" transform="translate(218 46) rotate(9) scale(.42)"/>
+<path fill="#103324" d="M0 232Q148 227 296 364 135 316 0 415Z"/>
+<use href="#stone" transform="translate(148 252) rotate(13) scale(.76)"/>
+<path d="M41 336 24 190 2 195 0 168 22 165 18 134 47 130 51 161 80 157 84 184 55 188 78 329Z"/>
+<use href="#grass" x="98" y="319"/><path d="M0 284Q52 347 121 311T277 353Q124 320 0 454Z"/>
+<g transform="translate(16 638) rotate(-12) scale(1.45)"><use href="#stone"/></g>
+<path d="M0 739Q96 698 245 798 114 775 0 846Z"/><use href="#grass" x="126" y="751"/>
+<g fill="#befc82" opacity=".61"><circle cx="212" cy="222" r="3"/><circle cx="178" cy="614" r="3"/><circle cx="194" cy="631" r="2"/></g>
+</svg>

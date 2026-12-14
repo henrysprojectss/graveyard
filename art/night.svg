@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 500" fill="#04170f">
+<path fill="#599779" d="M1285 15a42 42 0 1 1-26 75q78-14 26-75"/>
+<path fill="#32634f" d="M1110 85q26-10 41-6 17-37 46-15 31-47 55 8 24-3 34 8Z"/>
+<path d="M0 330L28 180 73 112 141 78 206 88 192 74 158 68 205 41 260 35 284 8 244 26 212 24 225 0H212L183 33 113 65 128 30 163 0H141L113 22 76 82 41 103 70 28 102 0H73L49 24 40 0H29L35 43 12 83 16 0H0Z"/>
+<path d="M86 165l25-19q4-29 26-26l13 7-13 1q-5 20-20 23l3 10h-6l-3-9zm1250-62 72-60 32 17v13l-31-16-46 38 77-10v14l-12 1v122h-58V104zm46 3v77h31v-77z" fill-rule="evenodd"/>
+<g id="fence">
+<path d="M0 267q22-22 42 4l-6-31 25 26 11-18 3 29q76-32 180-12v84Q89 315 0 389Z"/>
+<path id="spike" d="M62 320V183h-6l10-21 10 21h-6v137z"/>
+<use href="#spike" x="32"/><use href="#spike" x="96"/><use href="#spike" x="128"/><use href="#spike" x="160"/>
+<path d="M45 193q100-14 204 0v7q-104-12-204 1zm72-19h8v-16h10v16h10v9h-10v110h-10V183h-8z"/>
+</g>
+<use href="#fence" transform="translate(1500 14) scale(-1 1)"/>
+<g id="grave" transform="rotate(-16 320 172)">
+<path stroke="#03120c" stroke-width="7" fill="#315b44" d="M286 181v-61a35 35 0 0 1 70 0v61z"/>
+<path d="M315 157v-26h-15v-10h15v-13h10v13h15v10h-15v26z"/>
+<path d="M236 180q9-20 37-11l-9-17q19 2 26 17 18-10 43 1 7-21 25-21l-5 18 24-7-4 14 19 6z"/>
+</g>
+<use href="#grave" transform="translate(1440 0) scale(-1 1)"/>
+<path fill="#b6fb60" id="rays" d="M380 81l-40-12 6-14 36 17zm14-22-24-32 12-7 19 36zm-16 39-30 7-1-11 30-2z"/>
+<use href="#rays" transform="translate(1440 0) scale(-1 1)"/>
+</svg>
